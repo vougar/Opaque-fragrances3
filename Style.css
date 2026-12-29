@@ -1,0 +1,1181 @@
+/* ==========================================================================
+   OPAQUE Luxury Fragrance House — Dark Ocean Aesthetic
+   File:Style.css
+   Author: HERAN | Bole Road, Addis Ababa, Ethiopia
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. DESIGN TOKENS & CUSTOM PROPERTIES
+   -------------------------------------------------------------------------- */
+:root {
+    /* Abyssal Dark Ocean Palette */
+    --bg-abyss: #03070b;
+    --bg-deep: #07111a;
+    --bg-trench: #0a1926;
+    --bg-surface: rgba(9, 20, 31, 0.78);
+    --bg-surface-strong: rgba(7, 16, 25, 0.92);
+    --bg-glass: rgba(15, 31, 46, 0.42);
+
+    /* Borders & Dividers */
+    --border-subtle: rgba(158, 200, 220, 0.12);
+    --border-medium: rgba(158, 200, 220, 0.24);
+    --border-accent: rgba(158, 200, 220, 0.45);
+    --border-gold: rgba(201, 178, 138, 0.35);
+
+    /* Typography Colors */
+    --text-primary: #f1f6f9;
+    --text-secondary: #a7bac9;
+    --text-muted: #6c8396;
+    --text-inverse: #04080d;
+
+    /* Accent Colors */
+    --accent-ocean: #4e8ba8;
+    --accent-ocean-deep: #255169;
+    --accent-mist: #9ec8dc;
+    --accent-silver: #cfdce4;
+    --accent-gold: #c9b28a;
+    --accent-gold-soft: rgba(201, 178, 138, 0.15);
+
+    /* Typography Families */
+    --font-display: "Cinzel", "Georgia", serif;
+    --font-serif: "Cormorant Garamond", "Georgia", serif;
+    --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    /* Layout & Spacing */
+    --container-max: 1180px;
+    --container-narrow: 820px;
+    --header-height: 82px;
+    --section-space: clamp(4.5rem, 8vw, 7.5rem);
+
+    /* Geometry & Elevation */
+    --radius-xs: 2px;
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 14px;
+    --shadow-deep: 0 24px 60px rgba(0, 0, 0, 0.6);
+    --shadow-glow: 0 0 36px rgba(78, 139, 168, 0.18);
+    --shadow-btn: 0 12px 30px rgba(78, 139, 168, 0.32);
+
+    /* Transitions */
+    --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+    --transition-fast: 0.25s var(--ease-luxury);
+    --transition-base: 0.4s var(--ease-luxury);
+    --transition-slow: 0.7s var(--ease-luxury);
+}
+
+/* --------------------------------------------------------------------------
+   2. RESET & BASE ELEMENTS
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-height) + 20px);
+    background-color: var(--bg-abyss);
+}
+
+section[id],
+article[id] {
+    scroll-margin-top: calc(var(--header-height) + 20px);
+}
+
+body.ocean-abyss {
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.75;
+    color: var(--text-primary);
+    background-color: var(--bg-abyss);
+    background-image:
+        radial-gradient(circle at 18% 12%, rgba(37, 81, 105, 0.28) 0%, transparent 42%),
+        radial-gradient(circle at 82% 38%, rgba(16, 42, 62, 0.32) 0%, transparent 48%),
+        radial-gradient(circle at 50% 88%, rgba(20, 48, 68, 0.24) 0%, transparent 50%),
+        linear-gradient(180deg, #07131e 0%, #050b12 45%, #03070b 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+    flex: 1;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    color: inherit;
+}
+
+::selection {
+    background: rgba(78, 139, 168, 0.45);
+    color: var(--text-primary);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-abyss);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1b364a;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-ocean);
+}
+
+/* --------------------------------------------------------------------------
+   3. TYPOGRAPHY & UTILITY CONTAINERS
+   -------------------------------------------------------------------------- */
+.container {
+    width: 90%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+.container-narrow {
+    width: 90%;
+    max-width: var(--container-narrow);
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    color: var(--text-primary);
+    letter-spacing: 0.08em;
+    line-height: 1.25;
+}
+
+p {
+    color: var(--text-secondary);
+    margin-bottom: 1.1rem;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+strong {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.eyebrow,
+.section-tag {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--accent-mist);
+    margin-bottom: 1rem;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 4rem;
+}
+
+.section-header h2 {
+    font-size: clamp(1.9rem, 4vw, 2.85rem);
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    margin-bottom: 1rem;
+}
+
+.section-desc {
+    font-family: var(--font-serif);
+    font-size: 1.18rem;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+.section-divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, var(--border-medium) 50%, transparent 100%);
+    margin: 5rem 0;
+}
+
+/* --------------------------------------------------------------------------
+   4. NAVIGATION HEADER & SCROLL PROGRESS
+   -------------------------------------------------------------------------- */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    height: var(--header-height);
+    background: rgba(3, 7, 11, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    font-weight: 500;
+    letter-spacing: 0.38em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    transition: color var(--transition-fast), text-shadow var(--transition-fast);
+}
+
+.logo:hover {
+    color: var(--accent-mist);
+    text-shadow: 0 0 18px rgba(158, 200, 220, 0.35);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    position: relative;
+    font-size: 0.74rem;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    padding: 0.35rem 0;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background: linear-gradient(90deg, var(--accent-mist), var(--accent-gold));
+    transition: width var(--transition-base);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--text-primary);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.scroll-progress {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    background: rgba(158, 200, 220, 0.08);
+}
+
+.scroll-progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-ocean), var(--accent-mist), var(--accent-gold));
+    transition: width 0.12s linear;
+}
+
+/* --------------------------------------------------------------------------
+   5. HERO SECTIONS (INDEX & SUB-PAGES)
+   -------------------------------------------------------------------------- */
+.hero {
+    position: relative;
+    min-height: calc(100vh - var(--header-height));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 6rem 0 7rem;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 35%, rgba(35, 81, 108, 0.38) 0%, rgba(7, 17, 26, 0.65) 55%, rgba(3, 7, 11, 0.96) 100%);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(3, 7, 11, 0.2) 0%, transparent 40%, rgba(3, 7, 11, 0.9) 100%),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 119px,
+            rgba(158, 200, 220, 0.025) 120px
+        );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 860px;
+    animation: fade-up 1.1s var(--ease-luxury) both;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 6.2vw, 4.9rem);
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    line-height: 1.15;
+    text-transform: uppercase;
+    margin-bottom: 1.75rem;
+    background: linear-gradient(180deg, #ffffff 0%, #c8dbe6 75%, #8fb1c4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+    font-family: var(--font-serif);
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 300;
+    line-height: 1.65;
+    color: var(--text-secondary);
+    max-width: 650px;
+    margin: 0 auto 2.75rem;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+}
+
+/* Sub-page Hero (About & Contact) */
+.hero-page {
+    padding: clamp(5rem, 9vw, 7.5rem) 0 clamp(3.5rem, 6vw, 5rem);
+    text-align: center;
+    background: linear-gradient(180deg, rgba(16, 40, 58, 0.42) 0%, rgba(3, 7, 11, 0) 100%);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.hero-page .hero-title {
+    font-size: clamp(2.1rem, 4.8vw, 3.6rem);
+    margin-bottom: 1.25rem;
+}
+
+.hero-page .hero-subtitle {
+    margin-bottom: 0;
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    z-index: 2;
+}
+
+.scroll-line {
+    width: 1px;
+    height: 44px;
+    background: linear-gradient(180deg, var(--accent-mist), transparent);
+    animation: scroll-drift 2.2s infinite ease-in-out;
+}
+
+/* --------------------------------------------------------------------------
+   6. BUTTONS
+   -------------------------------------------------------------------------- */
+.btn-luxury,
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.95rem 2.35rem;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    border-radius: var(--radius-xs);
+    cursor: pointer;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.btn-luxury {
+    color: var(--text-inverse);
+    background: linear-gradient(135deg, #b8dae9 0%, #6ba5c0 55%, #4e8ba8 100%);
+    border: 1px solid rgba(184, 218, 233, 0.5);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.btn-luxury:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-btn);
+    background: linear-gradient(135deg, #d4ebf4 0%, #7eb8d3 55%, #5b9ab8 100%);
+}
+
+.btn-luxury:active {
+    transform: translateY(0);
+}
+
+.btn-outline {
+    color: var(--text-primary);
+    background: transparent;
+    border: 1px solid var(--border-medium);
+}
+
+.btn-outline:hover {
+    border-color: var(--accent-mist);
+    background: rgba(158, 200, 220, 0.08);
+    transform: translateY(-2px);
+}
+
+/* --------------------------------------------------------------------------
+   7. MANIFESTO / QUOTE BAND
+   -------------------------------------------------------------------------- */
+.manifesto-section {
+    padding: var(--section-space) 0;
+    background: linear-gradient(180deg, rgba(6, 15, 24, 0.4) 0%, rgba(10, 25, 38, 0.55) 50%, rgba(6, 15, 24, 0.4) 100%);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.manifesto-quote {
+    font-family: var(--font-serif);
+    font-size: clamp(1.55rem, 3.2vw, 2.4rem);
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: var(--text-primary);
+    margin: 0.75rem 0 1.75rem;
+}
+
+.manifesto-author {
+    font-size: 0.72rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+}
+
+/* --------------------------------------------------------------------------
+   8. SIGNATURE COLLECTION (ARGENTINE & MALENTINE)
+   -------------------------------------------------------------------------- */
+.collection-section,
+.story-section {
+    padding: var(--section-space) 0;
+}
+
+.fragrance-showcase {
+    display: grid;
+    grid-template-columns: 0.95fr 1.15fr;
+    gap: clamp(2.5rem, 5vw, 5rem);
+    align-items: center;
+}
+
+.fragrance-showcase.reverse .fragrance-media {
+    order: 2;
+}
+
+.fragrance-showcase.reverse .fragrance-details {
+    order: 1;
+}
+
+.bottle-frame {
+    position: relative;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: linear-gradient(145deg, #0b1c2a 0%, #040a10 100%);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-deep), var(--shadow-glow);
+    aspect-ratio: 4 / 5;
+    transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.bottle-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 55%, rgba(3, 7, 11, 0.72) 100%);
+    pointer-events: none;
+}
+
+.edition-badge {
+    position: absolute;
+    top: 1.25rem;
+    left: 1.25rem;
+    z-index: 2;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent-mist);
+    background: rgba(3, 7, 11, 0.78);
+    border: 1px solid var(--border-medium);
+    backdrop-filter: blur(8px);
+}
+
+.fragrance-category {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 0.75rem;
+}
+
+.fragrance-name {
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+}
+
+.fragrance-tagline {
+    font-family: var(--font-serif);
+    font-size: 1.28rem;
+    font-style: italic;
+    color: var(--accent-mist);
+    margin-bottom: 1.35rem;
+}
+
+.fragrance-copy {
+    font-size: 0.96rem;
+    line-height: 1.85;
+    color: var(--text-secondary);
+    margin-bottom: 1.65rem;
+}
+
+/* Interactive Notes / Wear Profile Tabs */
+.detail-tabs {
+    display: inline-flex;
+    gap: 0.5rem;
+    margin-bottom: 1.15rem;
+    padding: 0.25rem;
+    background: rgba(4, 10, 16, 0.72);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-xs);
+}
+
+.detail-tab {
+    padding: 0.45rem 1rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.detail-tab.is-active {
+    color: var(--text-primary);
+    background: rgba(78, 139, 168, 0.24);
+}
+
+.detail-panel {
+    display: none;
+}
+
+.detail-panel.is-active {
+    display: block;
+}
+
+/* Olfactory Notes Grid */
+.notes-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+    margin-bottom: 2rem;
+}
+
+.note-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.95rem 1.2rem;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-subtle);
+    border-left: 2px solid var(--accent-ocean);
+    border-radius: var(--radius-xs);
+    transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.note-box:hover {
+    border-color: var(--border-accent);
+    background: rgba(16, 36, 54, 0.55);
+}
+
+.note-stage {
+    font-size: 0.66rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent-mist);
+}
+
+.note-items {
+    font-family: var(--font-serif);
+    font-size: 1.08rem;
+    color: var(--text-primary);
+}
+
+/* Fragrance Metadata Row */
+.fragrance-meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding: 1.25rem 0;
+    margin-bottom: 2rem;
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.meta-label {
+    font-size: 0.64rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.meta-value {
+    font-size: 0.88rem;
+    font-weight: 400;
+    color: var(--text-primary);
+}
+
+.fragrance-actions {
+    margin-top: 1.25rem;
+}
+
+/* --------------------------------------------------------------------------
+   9. PILLARS / CARDS SECTION
+   -------------------------------------------------------------------------- */
+.pillars-section {
+    padding: var(--section-space) 0;
+    background: rgba(5, 12, 19, 0.52);
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+.pillar-card {
+    padding: 2.5rem 2.1rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-deep);
+    transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.pillar-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--border-accent);
+    box-shadow: 0 28px 65px rgba(0, 0, 0, 0.7), var(--shadow-glow);
+}
+
+.pillar-num {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 1.1rem;
+}
+
+.pillar-card h3 {
+    font-size: 1.25rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 0.9rem;
+}
+
+.pillar-card p {
+    font-size: 0.93rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   10. CONTACT PAGE & FORM
+   -------------------------------------------------------------------------- */
+.content-section {
+    padding: var(--section-space) 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.95fr 1.25fr;
+    gap: clamp(2rem, 4.5vw, 3.75rem);
+    align-items: start;
+}
+
+.contact-info,
+.contact-form-wrapper {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: clamp(2rem, 4vw, 3rem);
+    box-shadow: var(--shadow-deep);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.contact-info h2,
+.contact-form-wrapper h3 {
+    font-size: 1.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 1.75rem;
+}
+
+.contact-info p {
+    font-size: 0.95rem;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(158, 200, 220, 0.09);
+}
+
+.contact-info p:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    font-family: var(--font-serif);
+    font-size: 1.08rem;
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+.contact-info a {
+    color: var(--accent-mist);
+    border-bottom: 1px solid transparent;
+}
+
+.contact-info a:hover {
+    border-bottom-color: var(--accent-mist);
+}
+
+.copy-email-btn {
+    margin-left: 0.65rem;
+    padding: 0.25rem 0.65rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    background: rgba(78, 139, 168, 0.16);
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-xs);
+    color: var(--accent-mist);
+    cursor: pointer;
+    vertical-align: middle;
+    transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.copy-email-btn:hover {
+    background: rgba(78, 139, 168, 0.32);
+    border-color: var(--accent-mist);
+    color: var(--text-primary);
+}
+
+.form-group {
+    margin-bottom: 1.45rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 0.55rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.92rem 1.05rem;
+    font-size: 0.94rem;
+    color: var(--text-primary);
+    background: rgba(3, 8, 13, 0.78);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-xs);
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+}
+
+.form-group select {
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    background-image: linear-gradient(45deg, transparent 50%, var(--accent-mist) 50%),
+                      linear-gradient(135deg, var(--accent-mist) 50%, transparent 50%);
+    background-position: calc(100% - 18px) calc(50% - 2px), calc(100% - 13px) calc(50% - 2px);
+    background-size: 5px 5px, 5px 5px;
+    background-repeat: no-repeat;
+}
+
+.form-group select option {
+    background: var(--bg-deep);
+    color: var(--text-primary);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--text-muted);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-ocean);
+    background: rgba(6, 16, 25, 0.92);
+    box-shadow: 0 0 0 3px rgba(78, 139, 168, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+#contact-form .btn-luxury {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.form-status {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: var(--accent-mist);
+    min-height: 1.2em;
+    text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   11. CALL TO ACTION BANNER
+   -------------------------------------------------------------------------- */
+.cta-banner {
+    padding: clamp(4.5rem, 8vw, 6.5rem) 0;
+    background: radial-gradient(circle at 50% 50%, rgba(30, 68, 92, 0.35) 0%, transparent 68%);
+    text-align: center;
+}
+
+.cta-banner h2 {
+    font-size: clamp(1.9rem, 4vw, 2.75rem);
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    margin-bottom: 1rem;
+}
+
+.cta-banner p {
+    font-family: var(--font-serif);
+    font-size: 1.22rem;
+    max-width: 580px;
+    margin: 0 auto 2.25rem;
+}
+
+/* --------------------------------------------------------------------------
+   12. FOOTER
+   -------------------------------------------------------------------------- */
+.site-footer {
+    background: rgba(2, 5, 9, 0.96);
+    border-top: 1px solid var(--border-subtle);
+    padding: 4.5rem 0 2rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3.5rem;
+}
+
+.footer-brand .logo {
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.footer-brand p {
+    max-width: 320px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.footer-nav h4,
+.footer-contact h4 {
+    font-size: 0.72rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 1.25rem;
+}
+
+.footer-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.footer-nav a,
+.footer-contact a {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.footer-nav a:hover,
+.footer-contact a:hover {
+    color: var(--accent-mist);
+}
+
+.footer-contact p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(158, 200, 220, 0.08);
+}
+
+.footer-bottom p {
+    font-size: 0.74rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   13. INLINE SVG FRAGRANCE BOTTLES & ANIMATIONS
+   -------------------------------------------------------------------------- */
+.svg-bottle-frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.opaque-bottle {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    filter: drop-shadow(0 28px 40px rgba(0, 0, 0, 0.72));
+    transition: transform var(--transition-slow);
+}
+
+.svg-bottle-frame:hover .opaque-bottle {
+    transform: translateY(-8px) scale(1.03);
+}
+
+.edition-argentine .svg-bottle-frame:hover {
+    border-color: rgba(158, 200, 220, 0.48);
+    box-shadow: var(--shadow-deep), 0 0 46px rgba(110, 178, 212, 0.28);
+}
+
+.edition-malentine .svg-bottle-frame:hover {
+    border-color: rgba(201, 178, 138, 0.52);
+    box-shadow: var(--shadow-deep), 0 0 46px rgba(186, 118, 86, 0.28);
+}
+
+.mist-aura {
+    transform-origin: center;
+    animation: mist-drift 7s ease-in-out infinite alternate;
+}
+
+.bubble {
+    animation: bubble-rise 6.5s ease-in-out infinite;
+}
+
+.bubble.b2 {
+    animation-delay: -2.2s;
+    animation-duration: 7.8s;
+}
+
+.bubble.b3 {
+    animation-delay: -4.4s;
+    animation-duration: 5.9s;
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scroll-drift {
+    0% {
+        opacity: 0;
+        transform: scaleY(0.2);
+        transform-origin: top;
+    }
+    50% {
+        opacity: 1;
+        transform: scaleY(1);
+        transform-origin: top;
+    }
+    100% {
+        opacity: 0;
+        transform: scaleY(0.2);
+        transform-origin: bottom;
+    }
+}
+
+@keyframes mist-drift {
+    from {
+        transform: translate(-5px, 4px) scale(0.97);
+    }
+    to {
+        transform: translate(6px, -5px) scale(1.04);
+    }
+}
+
+@keyframes bubble-rise {
+    0% {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+    25% {
+        opacity: 0.75;
+    }
+    85% {
+        opacity: 0.35;
+    }
+    100% {
+        transform: translateY(-135px);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mist-aura,
+    .bubble,
+    .svg-bottle-frame:hover .opaque-bottle {
+        animation: none;
+        transform: none;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   14. RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+    .fragrance-showcase,
+    .fragrance-showcase.reverse {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .fragrance-showcase.reverse .fragrance-media,
+    .fragrance-showcase.reverse .fragrance-details {
+        order: initial;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 680px) {
+    :root {
+        --header-height: auto;
+    }
+
+    .nav-inner {
+        flex-direction: column;
+        gap: 0.9rem;
+        padding: 1rem 0;
+    }
+
+    .nav-links {
+        gap: 1.5rem;
+    }
+
+    .hero {
+        min-height: 82vh;
+        padding: 4.5rem 0 6rem;
+    }
+
+    .fragrance-meta {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+    }
+}

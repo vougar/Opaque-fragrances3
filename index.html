@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPAQUE | Luxury Fragrance House</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body class="ocean-abyss">
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <nav class="container nav-inner">
+            <a href="index.html" class="logo">OPAQUE</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="scroll-progress" aria-hidden="true">
+            <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+        </div>
+    </header>
+
+    <!-- Cinematic Hero Section -->
+    <main>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <p class="eyebrow">Haute Parfumerie &bull; Founded by HERAN</p>
+                <h1 class="hero-title">Born of the Deep.<br>Worn in Silence.</h1>
+                <p class="hero-subtitle">
+                    Two rare compositions sculpted from salt, shadow, smoke, and amber.
+                    An olfactory study in contrast—for those who leave an impression without speaking.
+                </p>
+                <div class="hero-actions">
+                    <a href="#collection" class="btn-luxury">Explore the Collection</a>
+                    <a href="about.html" class="btn-outline">Our Story</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- Philosophy Banner -->
+        <section class="manifesto-section">
+            <div class="container container-narrow">
+                <p class="section-tag">The Manifesto</p>
+                <h2 class="manifesto-quote">
+                    “Perfume is not meant to announce your arrival. It is meant to linger in the room long after the tide has pulled back.”
+                </h2>
+                <p class="manifesto-author">— HERAN, Founder &amp; Creative Director</p>
+            </div>
+        </section>
+
+        <!-- Signature Collection Section -->
+        <section id="collection" class="collection-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">The Dual Editions</p>
+                    <h2>Signature Fragrances</h2>
+                    <p class="section-desc">
+                        Hand-poured in small batches in Addis Ababa, each flacon houses an Extrait de Parfum concentration designed to evolve across twelve hours on skin.
+                    </p>
+                </div>
+
+                <!-- Fragrance 1: ARGENTINE -->
+                <article class="fragrance-showcase edition-argentine" id="argentine">
+                    <div class="fragrance-media">
+                        <div class="bottle-frame svg-bottle-frame">
+                            <svg class="opaque-bottle" viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="OPAQUE Argentine Bottle">
+                                <defs>
+                                    <radialGradient id="mist-arg" cx="50%" cy="55%" r="55%">
+                                        <stop offset="0%" stop-color="#9ec8dc" stop-opacity="0.38"/>
+                                        <stop offset="65%" stop-color="#255169" stop-opacity="0.16"/>
+                                        <stop offset="100%" stop-color="#03070b" stop-opacity="0"/>
+                                    </radialGradient>
+                                    <linearGradient id="glass-arg" x1="15%" y1="0%" x2="85%" y2="100%">
+                                        <stop offset="0%" stop-color="#cfe4ee" stop-opacity="0.48"/>
+                                        <stop offset="45%" stop-color="#4e8ba8" stop-opacity="0.32"/>
+                                        <stop offset="100%" stop-color="#0e2230" stop-opacity="0.72"/>
+                                    </linearGradient>
+                                    <linearGradient id="cap-arg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#d8e3e8"/>
+                                        <stop offset="50%" stop-color="#6b777e"/>
+                                        <stop offset="100%" stop-color="#23292d"/>
+                                    </linearGradient>
+                                    <clipPath id="bottle-clip-arg">
+                                        <path d="M138 112 C110 120, 88 152, 86 192 C84 225, 76 248, 86 286 C96 322, 114 348, 160 348 C206 348, 226 320, 234 282 C242 246, 232 222, 234 188 C236 150, 214 120, 182 112 Z"/>
+                                    </clipPath>
+                                    <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+                                        <feGaussianBlur stdDeviation="12"/>
+                                    </filter>
+                                </defs>
+
+                                <!-- Misty Aura -->
+                                <ellipse class="mist-aura" cx="160" cy="240" rx="110" ry="118" fill="url(#mist-arg)" filter="url(#soft-blur)"/>
+
+                                <!-- Irregular Hammered Cap -->
+                                <path d="M128 84 C126 62, 136 44, 158 42 C180 40, 194 56, 193 79 C192 94, 186 105, 178 109 L142 109 C133 104, 129 95, 128 84 Z"
+                                      fill="url(#cap-arg)" stroke="rgba(220,235,242,0.35)" stroke-width="1"/>
+                                <ellipse cx="152" cy="64" rx="14" ry="8" fill="rgba(255,255,255,0.18)"/>
+
+                                <!-- Irregular Glass Body -->
+                                <path d="M138 112 C110 120, 88 152, 86 192 C84 225, 76 248, 86 286 C96 322, 114 348, 160 348 C206 348, 226 320, 234 282 C242 246, 232 222, 234 188 C236 150, 214 120, 182 112 Z"
+                                      fill="url(#glass-arg)" stroke="rgba(180,218,234,0.45)" stroke-width="1.5"/>
+
+                                <!-- Meniscus & Rising Micro-Bubbles -->
+                                <g clip-path="url(#bottle-clip-arg)">
+                                    <path d="M76 168 Q160 162 244 168" fill="none" stroke="rgba(235,248,255,0.45)" stroke-width="1.4"/>
+                                    <circle class="bubble b1" cx="128" cy="316" r="2.4" fill="rgba(235,248,255,0.42)"/>
+                                    <circle class="bubble b2" cx="164" cy="328" r="1.8" fill="rgba(158,200,220,0.48)"/>
+                                    <circle class="bubble b3" cx="196" cy="310" r="2.8" fill="rgba(235,248,255,0.34)"/>
+                                </g>
+
+                                <!-- Inner Glass Mist & Specular Reflection -->
+                                <path d="M104 185 C100 225, 96 255, 108 292 C114 310, 126 322, 140 326"
+                                      fill="none" stroke="rgba(235,248,255,0.35)" stroke-width="4" stroke-linecap="round"/>
+                                <path d="M214 180 C218 220, 222 252, 210 290"
+                                      fill="none" stroke="rgba(158,200,220,0.22)" stroke-width="3" stroke-linecap="round"/>
+
+                                <!-- Dip Tube -->
+                                <line x1="160" y1="114" x2="168" y2="338" stroke="rgba(220,240,248,0.25)" stroke-width="1.4"/>
+
+                                <!-- Engraved Label -->
+                                <text x="160" y="218" text-anchor="middle" fill="#eef6fa" font-family="Cinzel, Georgia, serif" font-size="22" letter-spacing="6">OPAQUE</text>
+                                <text x="160" y="274" text-anchor="middle" fill="#cfe4ee" font-family="Montserrat, sans-serif" font-size="11.5" letter-spacing="3.5">ARGENTINE</text>
+                                <text x="160" y="294" text-anchor="middle" fill="#9ec8dc" font-family="Montserrat, sans-serif" font-size="7" letter-spacing="2">EXTRAIT DE PARFUM</text>
+                                <text x="160" y="307" text-anchor="middle" fill="#6c8396" font-family="Montserrat, sans-serif" font-size="6.5" letter-spacing="1.6">EDITION 01 &bull; 100ML</text>
+                            </svg>
+                            <div class="edition-badge">Edition 01</div>
+                        </div>
+                    </div>
+                    <div class="fragrance-details">
+                        <p class="fragrance-category">Aquatic Woody &bull; Extrait de Parfum</p>
+                        <h3 class="fragrance-name">ARGENTINE</h3>
+                        <p class="fragrance-tagline">Cold silver rain over dark coastal stone.</p>
+                        <p class="fragrance-copy">
+                            Argentine captures the exact breath before a midnight storm breaks across open water. Crisp, metallic, and fiercely composed, it opens with shattered bergamot and sea salt before sinking into smoked vetiver and wet slate.
+                        </p>
+
+                        <div class="detail-tabs" role="tablist" aria-label="Argentine details">
+                            <button type="button" class="detail-tab is-active" data-target="arg-notes">Notes</button>
+                            <button type="button" class="detail-tab" data-target="arg-profile">Wear Profile</button>
+                        </div>
+
+                        <div id="arg-notes" class="detail-panel is-active">
+                            <div class="notes-grid">
+                                <div class="note-box">
+                                    <span class="note-stage">Top Notes</span>
+                                    <span class="note-items">Silver Bergamot, Sea Salt, Crushed Juniper</span>
+                                </div>
+                                <div class="note-box">
+                                    <span class="note-stage">Heart Notes</span>
+                                    <span class="note-items">Cold Iris, Ocean Mist, Black Pepper</span>
+                                </div>
+                                <div class="note-box">
+                                    <span class="note-stage">Base Notes</span>
+                                    <span class="note-items">Smoked Vetiver, Driftwood, White Musk</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="arg-profile" class="detail-panel">
+                            <div class="notes-grid">
+                                <div class="note-box">
+                                    <span class="note-stage">Sillage</span>
+                                    <span class="note-items">Controlled magnetic aura—clean without turning sharp</span>
+                                </div>
+                                <div class="note-box">
+                                    <span class="note-stage">Best Moments</span>
+                                    <span class="note-items">Rainy mornings, evening dinners, sharp tailoring</span>
+                                </div>
+                                <div class="note-box">
+                                    <span class="note-stage">Drydown</span>
+                                    <span class="note-items">Mineral slate and dry vetiver anchored in soft musk</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fragrance-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Volume</span>
+                                <span class="meta-value">100 ml / 3.4 fl oz</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Longevity</span>
+                                <span class="meta-value">12+ Hours</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Concentration</span>
+                                <span class="meta-value">30% Oil</span>
+                            </div>
+                        </div>
+
+                        <div class="fragrance-actions">
+                            <a href="contact.html?edition=Argentine%20(100ml%20Extrait)" class="btn-luxury">Inquire &amp; Reserve</a>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="section-divider"></div>
+
+                <!-- Fragrance 2: MALENTINE -->
+                <article class="fragrance-showcase reverse edition-malentine" id="malentine">
+                    <div class="fragrance-media">
+                        <div class="bottle-frame svg-bottle-frame">
+                            <svg class="opaque-bottle" viewBox="0 0 320 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="OPAQUE Malentine Bottle">
+                                <defs>
+                                    <radialGradient id="mist-mal" cx="50%" cy="55%" r="55%">
+                                        <stop offset="0%" stop-color="#c9b28a" stop-opacity="0.32"/>
+                                        <stop offset="65%" stop-color="#5e2a34" stop-opacity="0.22"/>
+                                        <stop offset="100%" stop-color="#03070b" stop-opacity="0"/>
+                                    </radialGradient>
+                                    <linearGradient id="glass-mal" x1="15%" y1="0%" x2="85%" y2="100%">
+                                        <stop offset="0%" stop-color="#7d4a54" stop-opacity="0.52"/>
+                                        <stop offset="50%" stop-color="#3a1c24" stop-opacity="0.62"/>
+                                        <stop offset="100%" stop-color="#14090d" stop-opacity="0.88"/>
+                                    </linearGradient>
+                                    <linearGradient id="cap-mal" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#d4bd91"/>
+                                        <stop offset="50%" stop-color="#755a37"/>
+                                        <stop offset="100%" stop-color="#291f13"/>
+                                    </linearGradient>
+                                    <clipPath id="bottle-clip-mal">
+                                        <path d="M138 112 C110 120, 88 152, 86 192 C84 225, 76 248, 86 286 C96 322, 114 348, 160 348 C206 348, 226 320, 234 282 C242 246, 232 222, 234 188 C236 150, 214 120, 182 112 Z"/>
+                                    </clipPath>
+                                    <filter id="soft-blur-mal" x="-30%" y="-30%" width="160%" height="160%">
+                                        <feGaussianBlur stdDeviation="12"/>
+                                    </filter>
+                                </defs>
+
+                                <!-- Misty Aura -->
+                                <ellipse class="mist-aura" cx="160" cy="240" rx="110" ry="118" fill="url(#mist-mal)" filter="url(#soft-blur-mal)"/>
+
+                                <!-- Irregular Bronze Cap -->
+                                <path d="M128 84 C126 62, 136 44, 158 42 C180 40, 194 56, 193 79 C192 94, 186 105, 178 109 L142 109 C133 104, 129 95, 128 84 Z"
+                                      fill="url(#cap-mal)" stroke="rgba(212,189,145,0.4)" stroke-width="1"/>
+                                <ellipse cx="152" cy="64" rx="14" ry="8" fill="rgba(255,235,195,0.18)"/>
+
+                                <!-- Irregular Glass Body -->
+                                <path d="M138 112 C110 120, 88 152, 86 192 C84 225, 76 248, 86 286 C96 322, 114 348, 160 348 C206 348, 226 320, 234 282 C242 246, 232 222, 234 188 C236 150, 214 120, 182 112 Z"
+                                      fill="url(#glass-mal)" stroke="rgba(201,178,138,0.42)" stroke-width="1.5"/>
+
+                                <!-- Meniscus & Rising Micro-Bubbles -->
+                                <g clip-path="url(#bottle-clip-mal)">
+                                    <path d="M76 168 Q160 162 244 168" fill="none" stroke="rgba(240,220,185,0.4)" stroke-width="1.4"/>
+                                    <circle class="bubble b1" cx="122" cy="318" r="2.2" fill="rgba(240,220,185,0.38)"/>
+                                    <circle class="bubble b2" cx="162" cy="330" r="1.9" fill="rgba(201,178,138,0.45)"/>
+                                    <circle class="bubble b3" cx="202" cy="312" r="2.6" fill="rgba(240,220,185,0.3)"/>
+                                </g>
+
+                                <!-- Inner Glass Mist & Specular Reflection -->
+                                <path d="M104 185 C100 225, 96 255, 108 292 C114 310, 126 322, 140 326"
+                                      fill="none" stroke="rgba(240,220,185,0.28)" stroke-width="4" stroke-linecap="round"/>
+                                <path d="M214 180 C218 220, 222 252, 210 290"
+                                      fill="none" stroke="rgba(201,178,138,0.18)" stroke-width="3" stroke-linecap="round"/>
+
+                                <!-- Dip Tube -->
+                                <line x1="160" y1="114" x2="154" y2="338" stroke="rgba(212,189,145,0.22)" stroke-width="1.4"/>
+
+                                <!-- Engraved Label -->
+                                <text x="160" y="218" text-anchor="middle" fill="#e6cfa0" font-family="Cinzel, Georgia, serif" font-size="22" letter-spacing="6">OPAQUE</text>
+                                <text x="160" y="274" text-anchor="middle" fill="#d9be8d" font-family="Montserrat, sans-serif" font-size="11.5" letter-spacing="3.5">MALENTINE</text>
+                                <text x="160" y="294" text-anchor="middle" fill="#c9b28a" font-family="Montserrat, sans-serif" font-size="7" letter-spacing="2">EXTRAIT DE PARFUM</text>
+                                <text x="160" y="307" text-anchor="middle" fill="#8f785a" font-family="Montserrat, sans-serif" font-size="6.5" letter-spacing="1.6">EDITION 02 &bull; 100ML</text>
+                            </svg>
+                            <div class="edition-badge">Edition 02</div>
+                        </div>
+                    </div>
+                    <div class="fragrance-details">
+                        <p class="fragrance-category">Amber Velvet &bull; Extrait de Parfum</p>
+                        <h3 class="fragrance-name">MALENTINE</h3>
+                        <p class="fragrance-tagline">Velvet ember, dark rose, and midnight resin.</p>
+                        <p class="fragrance-copy">
+                            Where Argentine is frost and tide, Malentine is heat and shadow. Intoxicating and unapologetically deep, it weaves crimson saffron and burnt plum through a core of midnight rose, melting finally into aged oud and dark vanilla.
+                        </p>
+
+                        <div class="detail-tabs" role="tablist" aria-label="Malentine details">
+                            <button type="button" class="detail-tab is-active" data-target="mal-notes">Notes</button>
+                            <button type="button" class="detail-tab" data-target="mal-profile">Wear Profile</button>
+                        </div>
+
+                        <div id="mal-notes" class="detail-panel is-active">
+                            <div class="notes-grid">
+                                <div class="note-box">
+                                    <span class="note-stage">Top Notes</span>
+                                    <span class="note-items">Crimson Saffron, Burnt Plum, Pink Pepper</span>
+                                </div>
+                                <div class="note-box">
+                                    <span class="note-stage">Heart Notes</span>
+                                    <span class="note-items">Midnight Rose, Incense Smoke, Suede</span>
+                                </div>
+                                <div class="note-box">
+                                    <span class="note-stage">Base Notes</span>
+                                    <span class="note-items">Dark Oud, Amber Resin, Smoked Vanilla</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="mal-profile" class="detail-panel">
+                            <div class="notes-grid">
+                                <div class="note-box">
+                                    <span class="note-stage">Sillage</span>
+                                    <span class="note-items">Rich, enveloping trail that commands close rooms</span>
+                                </div>
+                                <div class="note-box">
+                                    <span class="note-stage">Best Moments</span>
+                                    <span class="note-items">Late nights, cold weather, formal gatherings</span>
+                                </div>
+                                <div class="note-box">
+                                    <span class="note-stage">Drydown</span>
+                                    <span class="note-items">Smoked vanilla, dark oud, and glowing amber resin</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fragrance-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Volume</span>
+                                <span class="meta-value">100 ml / 3.4 fl oz</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Longevity</span>
+                                <span class="meta-value">14+ Hours</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Concentration</span>
+                                <span class="meta-value">32% Oil</span>
+                            </div>
+                        </div>
+
+                        <div class="fragrance-actions">
+                            <a href="contact.html?edition=Malentine%20(100ml%20Extrait)" class="btn-luxury">Inquire &amp; Reserve</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Craftsmanship / Pillars Section -->
+        <section class="pillars-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">The Standard</p>
+                    <h2>Why OPAQUE</h2>
+                </div>
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <span class="pillar-num">01</span>
+                        <h3>Small-Batch Maceration</h3>
+                        <p>Every bottle is aged in darkened glass for eight weeks so top, heart, and base notes fuse into a single seamless trail.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <span class="pillar-num">02</span>
+                        <h3>Extrait Concentration</h3>
+                        <p>Formulated between 30% and 32% pure fragrance oil—designed to stay intimate and magnetic from dusk until dawn.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <span class="pillar-num">03</span>
+                        <h3>Addis Ababa Atelier</h3>
+                        <p>Conceived and curated in Ethiopia, blending rare botanicals and deep resins with an unmistakably modern dark-ocean aesthetic.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Call to Action -->
+        <section class="cta-banner">
+            <div class="container container-narrow">
+                <p class="section-tag">Private Orders</p>
+                <h2>Reserve Your Flacon</h2>
+                <p>
+                    Both <strong>Argentine</strong> and <strong>Malentine</strong> are available for direct inquiry and online reservation through our atelier.
+                </p>
+                <a href="contact.html" class="btn-luxury">Contact the Atelier</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">OPAQUE</a>
+                <p>Luxury fragrances crafted in shadow and salt. Founded by HERAN.</p>
+            </div>
+            <div class="footer-nav">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#argentine">Argentine</a></li>
+                    <li><a href="#malentine">Malentine</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Atelier</h4>
+                <p>Bole Road, Addis Ababa, Ethiopia</p>
+                <p><a href="mailto:vougar95@gmail.com">vougar95@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 OPAQUE Luxury Fragrances. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const progressBar = document.getElementById('scroll-progress-bar');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+            progressBar.style.width = `${pct}%`;
+        }, { passive: true });
+
+        document.querySelectorAll('.detail-tab').forEach((tab) => {
+            tab.addEventListener('click', () => {
+                const showcase = tab.closest('.fragrance-details');
+                showcase.querySelectorAll('.detail-tab').forEach((t) => t.classList.remove('is-active'));
+                showcase.querySelectorAll('.detail-panel').forEach((p) => p.classList.remove('is-active'));
+                tab.classList.add('is-active');
+                const target = document.getElementById(tab.dataset.target);
+                if (target) target.classList.add('is-active');
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | OPAQUE Luxury Fragrance House</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body class="ocean-abyss">
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <nav class="container nav-inner">
+            <a href="index.html" class="logo">OPAQUE</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="scroll-progress" aria-hidden="true">
+            <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="hero-page">
+            <div class="container container-narrow">
+                <p class="eyebrow">Private Correspondence</p>
+                <h1 class="hero-title">Contact the Atelier</h1>
+                <p class="hero-subtitle">
+                    Reserve a flacon of Argentine or Malentine, schedule a private consultation on Bole Road, or reach HERAN directly.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Grid & Private Form -->
+        <section class="content-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Founder, Location & Direct Details -->
+                    <div class="contact-info">
+                        <p class="section-tag">Addis Ababa Flagship</p>
+                        <h2>OPAQUE Atelier</h2>
+                        <p><strong>Founder:</strong> HERAN</p>
+                        <p>
+                            <strong>Direct Email:</strong>
+                            <a href="mailto:vougar95@gmail.com">vougar95@gmail.com</a>
+                            <button type="button" id="copy-email-btn" class="copy-email-btn" aria-label="Copy email address">Copy</button>
+                        </p>
+                        <p><strong>Location:</strong> Bole Road, Addis Ababa, Ethiopia</p>
+                        <p><strong>Signature Editions:</strong> Argentine (30% Extrait) &amp; Malentine (32% Extrait)</p>
+                        <p><strong>Appointments:</strong> Monday – Saturday, by inquiry</p>
+                        <p>
+                            Every correspondence is answered personally. For bespoke gifting, wholesale placement, or bottle reservations, include your preferred edition and quantity.
+                        </p>
+                    </div>
+
+                    <!-- Correspondence Form -->
+                    <div class="contact-form-wrapper">
+                        <p class="section-tag">Direct Dispatch</p>
+                        <h3>Send a Private Message</h3>
+                        <form id="contact-form" action="mailto:vougar95@gmail.com" method="POST" enctype="text/plain">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="HERAN">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required placeholder="vougar95@gmail.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="fragrance">Edition of Interest</label>
+                                <select id="fragrance" name="fragrance" required>
+                                    <option value="" disabled selected>Select a signature fragrance</option>
+                                    <option value="Argentine (100ml Extrait)">Argentine — Aquatic Woody (100ml)</option>
+                                    <option value="Malentine (100ml Extrait)">Malentine — Amber Velvet (100ml)</option>
+                                    <option value="Duo Set (Argentine & Malentine)">The Dual Set — Argentine &amp; Malentine</option>
+                                    <option value="General / Atelier Inquiry">General / Atelier Inquiry</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="inquiry-type">Inquiry Type</label>
+                                <select id="inquiry-type" name="inquiry_type">
+                                    <option value="Private Reservation">Private Reservation</option>
+                                    <option value="Bole Road Showroom Visit">Bole Road Showroom Visit</option>
+                                    <option value="Press & Collaborations">Press &amp; Collaborations</option>
+                                    <option value="Stockist / Wholesale">Stockist / Wholesale</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Share your reservation details, preferred delivery notes, or questions for HERAN..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-luxury">Transmit Inquiry</button>
+                            <p id="form-status" class="form-status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Reference Cards -->
+        <section class="pillars-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">At a Glance</p>
+                    <h2>Before You Reserve</h2>
+                </div>
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <span class="pillar-num">01</span>
+                        <h3>Argentine</h3>
+                        <p>Cold silver rain, sea salt, crushed juniper, cold iris, smoked vetiver, and driftwood. Built for crisp clarity and 12+ hour wear.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <span class="pillar-num">02</span>
+                        <h3>Malentine</h3>
+                        <p>Crimson saffron, burnt plum, midnight rose, incense smoke, dark oud, and smoked vanilla. Built for nocturnal warmth and 14+ hour wear.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <span class="pillar-num">03</span>
+                        <h3>Direct Line</h3>
+                        <p>Reach <strong>HERAN</strong> anytime at <strong>vougar95@gmail.com</strong> from our Bole Road flagship in Addis Ababa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">OPAQUE</a>
+                <p>Luxury fragrances crafted in shadow and salt. Founded by HERAN.</p>
+            </div>
+            <div class="footer-nav">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#argentine">Argentine</a></li>
+                    <li><a href="index.html#malentine">Malentine</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Atelier</h4>
+                <p>Bole Road, Addis Ababa, Ethiopia</p>
+                <p><a href="mailto:vougar95@gmail.com">vougar95@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 OPAQUE Luxury Fragrances. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const progressBar = document.getElementById('scroll-progress-bar');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+            progressBar.style.width = `${pct}%`;
+        }, { passive: true });
+
+        // Pre-select edition from index.html query param
+        const params = new URLSearchParams(window.location.search);
+        const editionParam = params.get('edition');
+        const fragranceSelect = document.getElementById('fragrance');
+        if (editionParam && fragranceSelect) {
+            const match = Array.from(fragranceSelect.options).find((opt) => opt.value === editionParam);
+            if (match) {
+                fragranceSelect.value = editionParam;
+            }
+        }
+
+        // Copy direct email button
+        const copyBtn = document.getElementById('copy-email-btn');
+        if (copyBtn) {
+            copyBtn.addEventListener('click', async () => {
+                const email = 'vougar95@gmail.com';
+                try {
+                    await navigator.clipboard.writeText(email);
+                    copyBtn.textContent = 'Copied';
+                } catch {
+                    const temp = document.createElement('textarea');
+                    temp.value = email;
+                    document.body.appendChild(temp);
+                    temp.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(temp);
+                    copyBtn.textContent = 'Copied';
+                }
+                setTimeout(() => {
+                    copyBtn.textContent = 'Copy';
+                }, 1800);
+            });
+        }
+
+        // Mailto dispatch
+        const contactForm = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
+
+        contactForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const nameVal = document.getElementById('name').value.trim();
+            const emailVal = document.getElementById('email').value.trim();
+            const editionVal = document.getElementById('fragrance').value;
+            const inquiryType = document.getElementById('inquiry-type').value;
+            const messageVal = document.getElementById('message').value.trim();
+
+            if (nameVal && editionVal) {
+                formStatus.textContent = `Preparing your correspondence for ${editionVal} to vougar95@gmail.com...`;
+            }
+            const subject = encodeURIComponent(`OPAQUE Inquiry: ${editionVal || 'Atelier'}`);
+            const body = encodeURIComponent(
+                `Name: ${nameVal}\nEmail: ${emailVal}\nEdition: ${editionVal}\nInquiry Type: ${inquiryType}\n\n${messageVal}`
+            );
+            window.location.href = `mailto:vougar95@gmail.com?subject=${subject}&body=${body}`;
+        });
+    </script>
+
+</body>
+</html>
